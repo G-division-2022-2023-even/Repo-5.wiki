@@ -11,13 +11,13 @@ Sl.No | Electronic components | Mechanical components | Mechanism/Working princi
 9.|Controllers, Servo motors|Arms, Frame and base|Articulated robots typically have six or more degrees of freedom, which enables them to move in a wide range of directions and perform complex tasks with precision. The joints or axes used in articulated robots may be driven by electric motors, hydraulic or pneumatic actuators, or other types of drive systems,Cutting stell, heavy duty robots , Spot welding etc|https://www.youtube.com/watch?v=a4ca04wG-cA&t=180s|
 10.|IR sensors||Tracking motion|
 11.|Servo motors||Helps in rotation in required angle|
-|12.| Microcontrollers         | Processing and control of robot functions | https://www.allonrobots.com/robot-microcontroller/ | ✓ | -          |
-| 2       | Sensors                  | Detect and measure physical properties and send signals to the controller | https://www.industr.com/en/industrial-robots-what-sensor-system-do-they-need-2636320 | ✓ | -          |
-| 3        |motor drivers |Control the speed, direction, and torque of the motors | https://youtu.be/PVyAcgYkzDs | ✓ | -  |   
-| 4       | Communication modules    | Enable communication between robot components and external devices | https://youtu.be/BOJSCkt_qt0 | ✓ | -          |
-| 5       | Programmable Logic Controllers (PLCs) | Control and monitor the robot's operation | https://youtu.be/uOtdWHMKhnw | ✓ | -          |
-| 6       | Motors                   | Provide motion to the robot's joints and end-effectors | https://en.wikipedia.org/wiki/Electric_motor | - | ✓          |
-| 7       | Gears and gearboxes      | Transmit power between motors and other mechanical components | http://www.robotiksistem.com/gears_gearbox.html | - | ✓          |
-| 8      | Joints and linkages      | Connect the robot's components and provide movement along axes | https://en.wikipedia.org/wiki/Linkage_(mechanical) | - | ✓          |
-| 9      | Grippers and end-effectors | Grasp and manipulate objects | https://www.motioncontroltips.com/electromechanical-grippers/ | - | ✓          |
-| 10      | Actuators                | Provide motion to the robot's joints and end-effectors using fluids or air | https://www.elprocus.com/robot-actuator/ | - | ✓          |
+12.| Microcontrollers|| Processing and control of robot functions | https://www.allonrobots.com/robot-microcontroller/ |
+13.| Sensors|| Detect and measure physical properties and send signals to the controller | https://www.industr.com/en/industrial-robots-what-sensor-system-do-they-need-263632|
+14.|motor drivers||Control the speed, direction, and torque of the motors | https://youtu.be/PVyAcgYkzDs   
+15.|Communication modules|| Enable communication between robot components and external devices | https://youtu.be/BOJSCkt_qt0 |
+16.| Programmable Logic Controllers (PLCs) || Control and monitor the robot's operation | https://youtu.be/uOtdWHMKhnw|
+17.|| Motors| Provide motion to the robot's joints and end-effectors | https://en.wikipedia.org/wiki/Electric_motor | 
+18.||Gears and gearboxes| Transmit power between motors and other mechanical components | http://www.robotiksistem.com/gears_gearbox.html | 
+19.|| Joints and linkages| Connect the robot's components and provide movement along axes | https://en.wikipedia.org/wiki/Linkage_(mechanical) |     
+20.|| Grippers and end-effectors | Grasp and manipulate objects | https://www.motioncontroltips.com/electromechanical-grippers/ |
+21.|| Actuators| Provide motion to the robot's joints and end-effectors using fluids or air | https://www.elprocus.com/robot-actuator/ |          
