@@ -1,4 +1,4 @@
-| Design Objectives        | Weights | Design 1(abhilash) | Design 2(siddrath) | Design 3(janvi) | Design 4(fathma) | Design 5(sankalp) |
+| Design Objectives        | Weights | Design 1(abhilash) | Design 2(siddharth) | Design 3(janvi) | Design 4(fathma) | Design 5(sankalp) |
 |-------------------------|--------|----------|----------|----------|----------|----------|
 | Cost                    |    8   |      +    |       +   |     +     |     datum        |  ++     |
 | Ease of use             |   5    |     ++     |   +       |     +     |      datum       |   -    |
