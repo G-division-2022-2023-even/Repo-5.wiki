@@ -23,13 +23,13 @@
 |            | Ease of use             | +              | The design is straightforward to use. |
 |            | Portability             | +              | The design is compact and easy to transport. |
 |            | Aesthetically attractive | ++             | The design is sleek and visually appealing. |
-|            | Accuracy                 | -              | The design is less accurate than some other options. |
+|            | Accuracy                 | -              | The design is less accurate than datum. |
 |------------|-------------------------|----------------|------------------------------|
 | 3          | Cost                    | +              | The design is budget-friendly. |
 |            | Ease of use             | +              | The design is user-friendly and easy to operate. |
 |            | Portability             | +              | The design is lightweight and portable. |
 |            | Aesthetically attractive | +              | The design is aesthetically pleasing. |
-|            | Accuracy                 | -              | The design is less accurate than some other options. |
+|            | Accuracy                 | -              | The design is less accurate than datum. |
 |------------|-------------------------|----------------|------------------------------|
 | 4          | Cost                    | datum              |  Taken as reference. |
 |            | Ease of use             | datum               | Taken as reference.. |
@@ -41,4 +41,4 @@
 |            | Ease of use             | -              | The design is somewhat difficult to use. |
 |            | Portability             | +              | The design is lightweight and portable. |
 |            | Aesthetically attractive | -              | The design is functional but not visually appealing. |
-|            | Accuracy                 | -              | The design is less accurate than some other options. |
+|            | Accuracy                 | -              | The design is less accurate than datum. |
